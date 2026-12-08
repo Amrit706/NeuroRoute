@@ -1,0 +1,18 @@
+[
+  {
+    "id": "OPS-01",
+    "questions": [
+      "When does boarding close?",
+      "What is the boarding cutoff?"
+    ],
+    "answer": "Boarding closes 18 minutes before departure."
+  },
+  {
+    "id": "OPS-02",
+    "questions": [
+      "What is the cabin baggage allowance?",
+      "How much cabin baggage can I carry?"
+    ],
+    "answer": "The cabin baggage allowance is 8 kg per passenger."
+  }
+]

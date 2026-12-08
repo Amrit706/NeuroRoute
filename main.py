@@ -1,20 +1,25 @@
-from router import choose_route
-from direct import run_direct
-from calculator import run_calculator
+from engine import run_query
+
 
 if __name__ == "__main__":
-    prompt = input("Enter a prompt: ")
-    route = choose_route(prompt)
-    print("Selected route:", route)
+    print("NeuroRoute is ready. Type 'exit' to quit.")
 
-    if route == "direct":
-        answer = run_direct(prompt)
-    elif route == "calculator":
-        answer = run_calculator(prompt)
-    else:
-        answer = None
+    while True:
+        prompt = input("\nEnter a prompt: ").strip()
 
-    if answer is None:
-        print("This route could not answer the prompt.")
-    else:
-        print("Answer:", answer)
+        if prompt.lower() == "exit":
+            break
+        if not prompt:
+            continue
+
+        result = run_query(prompt)
+
+        print("Route:", " -> ".join(result["path"]))
+        print("Status:", result["status"])
+
+        if result["answer"] is not None:
+            print("Answer:", result["answer"])
+        if result["source"] is not None:
+            print("Source:", result["source"])
+
+        print("Latency:", result["latency_ms"], "ms")
