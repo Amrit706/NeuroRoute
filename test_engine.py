@@ -19,6 +19,13 @@ class EngineTests(unittest.TestCase):
              ["direct", "retrieval"], "unresolved", None, None),
             ("Calculate 9 / 0",
              ["calculator"], "unresolved", None, None),
+            ("What time does boarding close?",
+             ["direct", "retrieval"], "accepted", boarding, "OPS-01"),
+            ("Handbook: cabin baggage allowance per passenger?",
+             ["retrieval"], "accepted",
+             "The cabin baggage allowance is 8 kg per passenger.", "OPS-02"),
+            ("When does boarding open?",
+             ["direct", "retrieval"], "unresolved", None, None),
         ]
 
         for prompt, path, status, answer, source in cases:
