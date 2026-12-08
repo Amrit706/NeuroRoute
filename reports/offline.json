@@ -1,0 +1,11 @@
+{
+  "routed": {
+    "passed": 25,
+    "cases": 30,
+    "errors": 0,
+    "mean_ms": 0.072,
+    "median_ms": 0.041,
+    "tokens": 0,
+    "estimated_usd": 0
+  }
+}

@@ -1,0 +1,31 @@
+group,prompt,lane,path,status,answer,source,passed,latency_ms,input_tokens,output_tokens,estimated_usd
+direct,Uppercase: flight ops,routed,direct,accepted,FLIGHT OPS,,True,0.055,0,0,0
+direct,Uppercase: gate B7,routed,direct,accepted,GATE B7,,True,0.033,0,0,0
+direct,Uppercase: route accepted,routed,direct,accepted,ROUTE ACCEPTED,,True,0.037,0,0,0
+direct,Uppercase: NeuroRoute v1,routed,direct,accepted,NEUROROUTE V1,,True,0.03,0,0,0
+direct,Uppercase: cabin crew,routed,direct,accepted,CABIN CREW,,True,0.026,0,0,0
+direct,Uppercase: delay: 15 min,routed,direct,accepted,DELAY: 15 MIN,,True,0.028,0,0,0
+direct,Uppercase: seat 18C,routed,direct,accepted,SEAT 18C,,True,0.023,0,0,0
+direct,Uppercase: boarding pass,routed,direct,accepted,BOARDING PASS,,True,0.023,0,0,0
+direct,Uppercase: retry once,routed,direct,accepted,RETRY ONCE,,True,0.023,0,0,0
+direct,Uppercase: quiet mode,routed,direct,accepted,QUIET MODE,,True,0.023,0,0,0
+knowledge,When does boarding close?,routed,direct > retrieval,accepted,Boarding closes 18 minutes before departure.,OPS-01,True,0.132,0,0,0
+knowledge,What is the boarding cutoff?,routed,direct > retrieval,accepted,Boarding closes 18 minutes before departure.,OPS-01,True,0.066,0,0,0
+knowledge,Handbook: boarding cutoff,routed,retrieval,accepted,Boarding closes 18 minutes before departure.,OPS-01,True,0.083,0,0,0
+knowledge,What time does boarding close?,routed,direct > retrieval,accepted,Boarding closes 18 minutes before departure.,OPS-01,True,0.082,0,0,0
+knowledge,"According to the handbook, when does boarding close?",routed,retrieval,accepted,Boarding closes 18 minutes before departure.,OPS-01,True,0.045,0,0,0
+knowledge,Handbook: cabin baggage allowance,routed,retrieval,accepted,The cabin baggage allowance is 8 kg per passenger.,OPS-02,True,0.102,0,0,0
+knowledge,How much cabin baggage can I carry?,routed,direct > retrieval,accepted,The cabin baggage allowance is 8 kg per passenger.,OPS-02,True,0.083,0,0,0
+knowledge,What is my cabin baggage allowance?,routed,direct > retrieval,accepted,The cabin baggage allowance is 8 kg per passenger.,OPS-02,True,0.112,0,0,0
+knowledge,When does boarding open?,routed,direct > retrieval,unresolved,,,True,0.08,0,0,0
+knowledge,Handbook: what does parking cost?,routed,retrieval,unresolved,,,True,0.076,0,0,0
+tool_or_summary,Calculate (23 + 13) * 2,routed,calculator > expression_tool,accepted,72,,True,0.414,0,0,0
+tool_or_summary,Calculate 17 - 17,routed,calculator,accepted,0,,True,0.033,0,0,0
+tool_or_summary,Calculate -4 * (3 + 9),routed,calculator > expression_tool,accepted,-48,,True,0.13,0,0,0
+tool_or_summary,Calculate 1 + 29 / 4,routed,calculator > expression_tool,accepted,8.25,,True,0.185,0,0,0
+tool_or_summary,Calculate 99 / 0,routed,calculator,unresolved,,,True,0.084,0,0,0
+tool_or_summary,Summarize: The pilot received 120 requests. Local tools handled 80. Hosted models handled 40.,routed,summarize,unresolved,,,False,0.025,0,0,0
+tool_or_summary,Summarize: Latency fell from 90 ms to 45 ms across 20 runs.,routed,summarize,unresolved,,,False,0.022,0,0,0
+tool_or_summary,Summarize: The warehouse received 350 parcels and dispatched 125.,routed,summarize,unresolved,,,False,0.036,0,0,0
+tool_or_summary,Summarize: There are 18 seats. Staff reserved 7 for transfers.,routed,summarize,unresolved,,,False,0.026,0,0,0
+tool_or_summary,Summarize: The team processed 30 cases on Monday and 25 on Tuesday.,routed,summarize,unresolved,,,False,0.033,0,0,0

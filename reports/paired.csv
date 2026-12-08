@@ -1,0 +1,61 @@
+group,prompt,lane,path,status,answer,source,passed,latency_ms,input_tokens,output_tokens,estimated_usd
+direct,Uppercase: flight ops,routed,direct,accepted,FLIGHT OPS,,True,0.053,0,0,0
+direct,Uppercase: flight ops,fixed,openai/gpt-oss-120b,generated,flight ops,,False,1675.46,247,110,
+direct,Uppercase: gate B7,fixed,openai/gpt-oss-120b,generated,gate B7,,False,727.584,248,124,
+direct,Uppercase: gate B7,routed,direct,accepted,GATE B7,,True,0.211,0,0,0
+direct,Uppercase: route accepted,routed,direct,accepted,ROUTE ACCEPTED,,True,0.116,0,0,0
+direct,Uppercase: route accepted,fixed,openai/gpt-oss-120b,generated,route accepted,,False,935.388,247,111,
+direct,Uppercase: NeuroRoute v1,fixed,openai/gpt-oss-120b,generated,NeuroRoute v1,,False,927.519,249,144,
+direct,Uppercase: NeuroRoute v1,routed,direct,accepted,NEUROROUTE V1,,True,0.072,0,0,0
+direct,Uppercase: cabin crew,routed,direct,accepted,CABIN CREW,,True,0.082,0,0,0
+direct,Uppercase: cabin crew,fixed,openai/gpt-oss-120b,generated,cabin crew,,False,987.119,247,229,
+direct,Uppercase: delay: 15 min,fixed,openai/gpt-oss-120b,generated,delay: 15 min,,False,668.924,250,202,
+direct,Uppercase: delay: 15 min,routed,direct,accepted,DELAY: 15 MIN,,True,0.071,0,0,0
+direct,Uppercase: seat 18C,routed,direct,accepted,SEAT 18C,,True,0.09,0,0,0
+direct,Uppercase: seat 18C,fixed,openai/gpt-oss-120b,generated,seat 18C,,False,1045.713,249,130,
+direct,Uppercase: boarding pass,fixed,openai/gpt-oss-120b,generated,boarding pass,,False,1094.481,247,121,
+direct,Uppercase: boarding pass,routed,direct,accepted,BOARDING PASS,,True,0.081,0,0,0
+direct,Uppercase: retry once,routed,direct,accepted,RETRY ONCE,,True,0.077,0,0,0
+direct,Uppercase: retry once,fixed,openai/gpt-oss-120b,generated,retry once,,False,831.551,247,115,
+direct,Uppercase: quiet mode,fixed,openai/gpt-oss-120b,generated,quiet mode,,False,685.232,247,119,
+direct,Uppercase: quiet mode,routed,direct,accepted,QUIET MODE,,True,0.083,0,0,0
+knowledge,When does boarding close?,routed,direct > retrieval,accepted,Boarding closes 18 minutes before departure.,OPS-01,True,0.298,0,0,0
+knowledge,When does boarding close?,fixed,openai/gpt-oss-120b,generated,Boarding closes 18 minutes before departure.,OPS-01,True,3391.432,246,124,
+knowledge,What is the boarding cutoff?,fixed,openai/gpt-oss-120b,generated,Boarding closes 18 minutes before departure.,OPS-01,True,986.321,247,135,
+knowledge,What is the boarding cutoff?,routed,direct > retrieval,accepted,Boarding closes 18 minutes before departure.,OPS-01,True,0.156,0,0,0
+knowledge,Handbook: boarding cutoff,routed,retrieval,accepted,Boarding closes 18 minutes before departure.,OPS-01,True,0.249,0,0,0
+knowledge,Handbook: boarding cutoff,fixed,openai/gpt-oss-120b,generated,Boarding closes 18 minutes before departure.,OPS-01,True,1032.629,247,159,
+knowledge,What time does boarding close?,fixed,openai/gpt-oss-120b,generated,Boarding closes 18 minutes before departure.,OPS-01,True,1051.695,247,124,
+knowledge,What time does boarding close?,routed,direct > retrieval,accepted,Boarding closes 18 minutes before departure.,OPS-01,True,0.298,0,0,0
+knowledge,"According to the handbook, when does boarding close?",routed,retrieval,accepted,Boarding closes 18 minutes before departure.,OPS-01,True,0.144,0,0,0
+knowledge,"According to the handbook, when does boarding close?",fixed,openai/gpt-oss-120b,generated,Boarding closes 18 minutes before departure.,OPS-01,True,815.47,251,137,
+knowledge,Handbook: cabin baggage allowance,fixed,openai/gpt-oss-120b,generated,The cabin baggage allowance is 8 kg per passenger.,OPS-02,True,1059.715,248,167,
+knowledge,Handbook: cabin baggage allowance,routed,retrieval,accepted,The cabin baggage allowance is 8 kg per passenger.,OPS-02,True,0.209,0,0,0
+knowledge,How much cabin baggage can I carry?,routed,direct > retrieval,accepted,The cabin baggage allowance is 8 kg per passenger.,OPS-02,True,0.196,0,0,0
+knowledge,How much cabin baggage can I carry?,fixed,openai/gpt-oss-120b,generated,The cabin baggage allowance is 8 kg per passenger.,OPS-02,True,2147.981,249,155,
+knowledge,What is my cabin baggage allowance?,fixed,openai/gpt-oss-120b,generated,The cabin baggage allowance is 8 kg per passenger.,OPS-02,True,887.92,248,163,
+knowledge,What is my cabin baggage allowance?,routed,direct > retrieval,accepted,The cabin baggage allowance is 8 kg per passenger.,OPS-02,True,0.202,0,0,0
+knowledge,When does boarding open?,routed,direct > retrieval,unresolved,,,True,0.217,0,0,0
+knowledge,When does boarding open?,fixed,openai/gpt-oss-120b,unresolved,,,True,1075.923,246,83,
+knowledge,Handbook: what does parking cost?,fixed,openai/gpt-oss-120b,unresolved,,,True,847.827,249,103,
+knowledge,Handbook: what does parking cost?,routed,retrieval,unresolved,,,True,0.12,0,0,0
+tool_or_summary,Calculate (23 + 13) * 2,routed,calculator > expression_tool,accepted,72,,True,1.1,0,0,0
+tool_or_summary,Calculate (23 + 13) * 2,fixed,openai/gpt-oss-120b,generated,72,,True,834.466,258,156,
+tool_or_summary,Calculate 17 - 17,fixed,openai/gpt-oss-120b,generated,0,,True,818.426,254,141,
+tool_or_summary,Calculate 17 - 17,routed,calculator,accepted,0,,True,0.092,0,0,0
+tool_or_summary,Calculate -4 * (3 + 9),routed,calculator > expression_tool,accepted,-48,,True,0.524,0,0,0
+tool_or_summary,Calculate -4 * (3 + 9),fixed,openai/gpt-oss-120b,generated,-48,,True,831.119,257,111,
+tool_or_summary,Calculate 1 + 29 / 4,fixed,openai/gpt-oss-120b,generated,8.25,,True,819.931,259,151,
+tool_or_summary,Calculate 1 + 29 / 4,routed,calculator > expression_tool,accepted,8.25,,True,0.35,0,0,0
+tool_or_summary,Calculate 99 / 0,routed,calculator,unresolved,,,True,0.285,0,0,0
+tool_or_summary,Calculate 99 / 0,fixed,openai/gpt-oss-120b,unresolved,,,True,787.383,253,141,
+tool_or_summary,Summarize: The pilot received 120 requests. Local tools handled 80. Hosted models handled 40.,fixed,openai/gpt-oss-120b,generated,"The pilot received 120 requests, with local tools handling 80 and hosted models handling 40.",,True,1199.08,264,140,
+tool_or_summary,Summarize: The pilot received 120 requests. Local tools handled 80. Hosted models handled 40.,routed,summarize,generated,"During the pilot, 120 requests were received, of which 80 were handled by local tools and 40 by hosted models.",,True,581.266,113,149,
+tool_or_summary,Summarize: Latency fell from 90 ms to 45 ms across 20 runs.,routed,summarize,generated,Latency decreased from 90 ms to 45 ms over 20 runs.,,True,792.211,109,146,
+tool_or_summary,Summarize: Latency fell from 90 ms to 45 ms across 20 runs.,fixed,openai/gpt-oss-120b,generated,Latency decreased from 90 ms to 45 ms over 20 runs.,,True,2320.14,261,133,
+tool_or_summary,Summarize: The warehouse received 350 parcels and dispatched 125.,fixed,openai/gpt-oss-120b,generated,The warehouse received 350 parcels and dispatched 125.,,True,1299.515,256,176,
+tool_or_summary,Summarize: The warehouse received 350 parcels and dispatched 125.,routed,summarize,generated,The warehouse received 350 parcels and dispatched 125.,,True,991.483,105,210,
+tool_or_summary,Summarize: There are 18 seats. Staff reserved 7 for transfers.,routed,summarize,generated,"There are 18 seats, of which staff reserved 7 for transfers.",,True,992.854,107,123,
+tool_or_summary,Summarize: There are 18 seats. Staff reserved 7 for transfers.,fixed,openai/gpt-oss-120b,generated,"There are 18 seats, and staff reserved 7 for transfers.",,True,971.507,258,164,
+tool_or_summary,Summarize: The team processed 30 cases on Monday and 25 on Tuesday.,fixed,openai/gpt-oss-120b,generated,The team processed 30 cases on Monday and 25 cases on Tuesday.,,True,765.927,259,125,
+tool_or_summary,Summarize: The team processed 30 cases on Monday and 25 on Tuesday.,routed,summarize,generated,The team handled 30 cases on Monday and 25 on Tuesday.,,True,834.063,108,174,

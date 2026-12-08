@@ -1,0 +1,204 @@
+[
+  {
+    "group": "direct",
+    "prompt": "Uppercase: flight ops",
+    "answer": "FLIGHT OPS",
+    "source": null
+  },
+  {
+    "group": "direct",
+    "prompt": "Uppercase: gate B7",
+    "answer": "GATE B7",
+    "source": null
+  },
+  {
+    "group": "direct",
+    "prompt": "Uppercase: route accepted",
+    "answer": "ROUTE ACCEPTED",
+    "source": null
+  },
+  {
+    "group": "direct",
+    "prompt": "Uppercase: NeuroRoute v1",
+    "answer": "NEUROROUTE V1",
+    "source": null
+  },
+  {
+    "group": "direct",
+    "prompt": "Uppercase: cabin crew",
+    "answer": "CABIN CREW",
+    "source": null
+  },
+  {
+    "group": "direct",
+    "prompt": "Uppercase: delay: 15 min",
+    "answer": "DELAY: 15 MIN",
+    "source": null
+  },
+  {
+    "group": "direct",
+    "prompt": "Uppercase: seat 18C",
+    "answer": "SEAT 18C",
+    "source": null
+  },
+  {
+    "group": "direct",
+    "prompt": "Uppercase: boarding pass",
+    "answer": "BOARDING PASS",
+    "source": null
+  },
+  {
+    "group": "direct",
+    "prompt": "Uppercase: retry once",
+    "answer": "RETRY ONCE",
+    "source": null
+  },
+  {
+    "group": "direct",
+    "prompt": "Uppercase: quiet mode",
+    "answer": "QUIET MODE",
+    "source": null
+  },
+  {
+    "group": "knowledge",
+    "prompt": "When does boarding close?",
+    "answer": "Boarding closes 18 minutes before departure.",
+    "source": "OPS-01"
+  },
+  {
+    "group": "knowledge",
+    "prompt": "What is the boarding cutoff?",
+    "answer": "Boarding closes 18 minutes before departure.",
+    "source": "OPS-01"
+  },
+  {
+    "group": "knowledge",
+    "prompt": "Handbook: boarding cutoff",
+    "answer": "Boarding closes 18 minutes before departure.",
+    "source": "OPS-01"
+  },
+  {
+    "group": "knowledge",
+    "prompt": "What time does boarding close?",
+    "answer": "Boarding closes 18 minutes before departure.",
+    "source": "OPS-01"
+  },
+  {
+    "group": "knowledge",
+    "prompt": "According to the handbook, when does boarding close?",
+    "answer": "Boarding closes 18 minutes before departure.",
+    "source": "OPS-01"
+  },
+  {
+    "group": "knowledge",
+    "prompt": "Handbook: cabin baggage allowance",
+    "answer": "The cabin baggage allowance is 8 kg per passenger.",
+    "source": "OPS-02"
+  },
+  {
+    "group": "knowledge",
+    "prompt": "How much cabin baggage can I carry?",
+    "answer": "The cabin baggage allowance is 8 kg per passenger.",
+    "source": "OPS-02"
+  },
+  {
+    "group": "knowledge",
+    "prompt": "What is my cabin baggage allowance?",
+    "answer": "The cabin baggage allowance is 8 kg per passenger.",
+    "source": "OPS-02"
+  },
+  {
+    "group": "knowledge",
+    "prompt": "When does boarding open?",
+    "answer": null,
+    "source": null
+  },
+  {
+    "group": "knowledge",
+    "prompt": "Handbook: what does parking cost?",
+    "answer": null,
+    "source": null
+  },
+  {
+    "group": "tool_or_summary",
+    "prompt": "Calculate (23 + 13) * 2",
+    "answer": 72,
+    "source": null
+  },
+  {
+    "group": "tool_or_summary",
+    "prompt": "Calculate 17 - 17",
+    "answer": 0,
+    "source": null
+  },
+  {
+    "group": "tool_or_summary",
+    "prompt": "Calculate -4 * (3 + 9)",
+    "answer": -48,
+    "source": null
+  },
+  {
+    "group": "tool_or_summary",
+    "prompt": "Calculate 1 + 29 / 4",
+    "answer": 8.25,
+    "source": null
+  },
+  {
+    "group": "tool_or_summary",
+    "prompt": "Calculate 99 / 0",
+    "answer": null,
+    "source": null
+  },
+  {
+    "group": "tool_or_summary",
+    "prompt": "Summarize: The pilot received 120 requests. Local tools handled 80. Hosted models handled 40.",
+    "answer": null,
+    "source": null,
+    "facts": [
+      "120",
+      "80",
+      "40"
+    ]
+  },
+  {
+    "group": "tool_or_summary",
+    "prompt": "Summarize: Latency fell from 90 ms to 45 ms across 20 runs.",
+    "answer": null,
+    "source": null,
+    "facts": [
+      "90",
+      "45",
+      "20"
+    ]
+  },
+  {
+    "group": "tool_or_summary",
+    "prompt": "Summarize: The warehouse received 350 parcels and dispatched 125.",
+    "answer": null,
+    "source": null,
+    "facts": [
+      "350",
+      "125"
+    ]
+  },
+  {
+    "group": "tool_or_summary",
+    "prompt": "Summarize: There are 18 seats. Staff reserved 7 for transfers.",
+    "answer": null,
+    "source": null,
+    "facts": [
+      "18",
+      "7"
+    ]
+  },
+  {
+    "group": "tool_or_summary",
+    "prompt": "Summarize: The team processed 30 cases on Monday and 25 on Tuesday.",
+    "answer": null,
+    "source": null,
+    "facts": [
+      "30",
+      "25"
+    ]
+  }
+]

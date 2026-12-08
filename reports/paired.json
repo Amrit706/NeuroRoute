@@ -1,0 +1,20 @@
+{
+  "routed": {
+    "passed": 30,
+    "cases": 30,
+    "errors": 0,
+    "mean_ms": 139.908,
+    "median_ms": 0.206,
+    "tokens": 1344,
+    "estimated_usd": null
+  },
+  "fixed": {
+    "passed": 20,
+    "cases": 30,
+    "errors": 0,
+    "mean_ms": 1117.446,
+    "median_ms": 953.447,
+    "tokens": 11728,
+    "estimated_usd": null
+  }
+}
