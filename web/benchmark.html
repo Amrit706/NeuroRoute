@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>NeuroRoute · Benchmark</title><link rel="stylesheet" href="/assets/style.css"></head><body><main><header><strong>NeuroRoute</strong><a href="/">Route explorer</a></header><h1>Paired benchmark</h1><article><p id="detail">Loading measured results…</p><div id="rows"></div></article></main><script>
+async function loadReport() {
+  const detail = document.getElementById("detail");
+  try {
+    const response = await fetch("/assets/benchmark-results.json");
+    if (!response.ok) throw new Error("No published report yet. Run the paired benchmark to publish measured results.");
+    const data = await response.json();
+    const fmt = x => Number(x).toLocaleString(undefined, {maximumFractionDigits: 2});
+    detail.textContent = "Same prompts in both lanes. Quality is scored by exact answers, citations, or numeric preservation.";
+    for (const lane of ["routed","fixed"]) {
+      const r = data[lane];
+      const line = document.createElement("p");
+      line.textContent = lane + " · passed " + r.passed + "/" + r.cases + " · mean " + fmt(r.mean_ms) + " ms · median " + fmt(r.median_ms) + " ms · " + r.tokens + " model tokens";
+      document.getElementById("rows").append(line);
+    }
+    const r = data.routed, f = data.fixed;
+    const line = document.createElement("p");
+    line.textContent = "Tokens saved: " + fmt(f.tokens-r.tokens) + " · mean latency reduction: " + fmt(100*(1-r.mean_ms/f.mean_ms)) + "%";
+    if (f.estimated_usd != null && r.estimated_usd != null) line.textContent += " · estimated USD saved: " + (f.estimated_usd-r.estimated_usd).toFixed(6);
+    document.getElementById("rows").append(line);
+  } catch (err) { detail.textContent=err.message; }
+}
+loadReport();
+</script></body></html>

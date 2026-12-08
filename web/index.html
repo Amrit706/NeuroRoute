@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NeuroRoute · Route explorer</title><link rel="stylesheet" href="/assets/style.css"><script src="/assets/app.js" defer></script></head>
+<body><main><header><strong>NeuroRoute</strong><a href="/assets/benchmark.html">Benchmark</a><span id="health">Connecting…</span></header>
+<h1>Route explorer</h1><div class="layout"><form id="request"><label for="prompt">Request</label>
+<textarea id="prompt" rows="5" maxlength="4000" required>What time does boarding close?</textarea>
+<label for="example">Example</label><select id="example"><option>Handbook fallback</option><option>Direct formatting</option><option>Calculator</option><option>Missing evidence</option><option>Hosted summary</option></select>
+<label class="check"><input id="live" type="checkbox"> Allow hosted summary calls</label>
+<button id="run">Run request</button></form><section><div class="graph"><h2>Execution path</h2>
+<div id="path" aria-live="polite">Ready</div></div><article><h2>Answer</h2><output id="answer">Run a request to see its answer.</output><p id="source"></p></article></section></div>
+<section class="metrics"><div>Latency<strong id="ms">—</strong></div><div>Model tokens<strong id="tokens">—</strong></div><div>Outcome<strong id="outcome">—</strong></div></section>
+<section class="trace"><h2>Execution trace</h2><ol id="steps"></ol></section></main></body></html>
