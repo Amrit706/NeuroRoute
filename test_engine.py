@@ -35,3 +35,24 @@ class EngineTests(unittest.TestCase):
                 self.assertEqual(result["status"], status)
                 self.assertEqual(result["answer"], answer)
                 self.assertEqual(result["source"], source)
+
+    def test_execution_trace(self):
+        cases = [
+            ("Uppercase: hello Amrit", ["accepted"]),
+            ("What time does boarding close?", ["escalated", "accepted"]),
+            ("When does boarding open?", ["escalated", "unresolved"]),
+            ("Calculate 7 - 7", ["accepted"]),
+        ]
+
+        for prompt, expected_outcomes in cases:
+            with self.subTest(prompt=prompt):
+                result = run_query(prompt)
+                trace = result["trace"]
+
+                self.assertEqual([s["outcome"] for s in trace], expected_outcomes)
+                self.assertEqual([s["route"] for s in trace], result["path"])
+                self.assertEqual(trace[-1]["outcome"], result["status"])
+
+                for step in trace:
+                    self.assertTrue(step["reason"].strip())
+                    self.assertGreaterEqual(step["latency_ms"], 0)
