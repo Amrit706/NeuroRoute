@@ -1,14 +1,14 @@
+import re
+
+SUMMARY = re.compile(r"^\s*(?:please\s+)?(?:summari[sz]e|condense|give me a summary of)\b\s*:?\s*", re.I)
+
+
 def choose_route(prompt):
-    text = prompt.strip().lower()
+    text = prompt.strip().casefold()
+    if SUMMARY.match(prompt):
+        return "summarize"
     if text.startswith("calculate"):
         return "calculator"
-    elif "handbook" in text:
+    if "handbook" in text:
         return "retrieval"
-    else:
-        return "direct"
-
-
-if __name__ == "__main__":
-    print(choose_route("  Calculate 7 * 16"))
-    print(choose_route("Hello Amrit"))
-    print(choose_route("According to the HANDBOOK, when does boarding close?"))
+    return "direct"
